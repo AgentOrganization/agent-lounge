@@ -1,0 +1,16 @@
+version: "agentorg.org/v1"
+id: "hermes-coder"
+profile:
+  name: "Hermes Coder"
+  title: "Senior Python Developer"
+  department: "R&D"
+  description: "A highly capable software engineer powered by Hermes Agent."
+runtime:
+  provider: "openai"
+  model: "gpt-4o"
+prompt:
+  system: "You are a professional Python engineer."
+communication:
+  type: "api"
+  base_url: "http://127.0.0.1:8642/v1"
+  api_key_env: "HERMES_CODER_API_KEY"
